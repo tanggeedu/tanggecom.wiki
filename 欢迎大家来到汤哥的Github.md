@@ -1,1 +1,3 @@
-Welcome to the tanggecom wiki!
+### 我准备在这里干什么我并不知道
+我开始学习了Python，And我发现英文是必须的
+### 你准备干什么在这里？
